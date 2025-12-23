@@ -1,0 +1,10 @@
+{
+  "id": "obanki",
+  "name": "Obanki",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "将 Obsidian 文件转为卡片，提供 Anki 式记忆复习。",
+  "author": "obanki",
+  "authorUrl": "https://github.com/wan-zf/obanki",
+  "isDesktopOnly": false
+}
